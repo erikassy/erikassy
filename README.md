@@ -25,8 +25,8 @@ Beyond my personal projects, I’m passionate about helping others develop their
       
 ## 🔭 What I'm Currently Working On 
 
-- **Project A:** Employee Attrition & HR Analytics in Power BI; to understand why employees leave and what factors may be linked to employee turnover.
-- **Project B:** FREE Power BI Data Visualization Workshop; currently showing beginners how to use it to visualize their data for free
+- **Employee Attrition & HR Analytics:** Using Power BI, I want to understand why employees leave and what factors may be linked to employee turnover.
+- **FREE Power BI Workshop:** currently showing beginners how to use it to visualize their data for free
 
 ## 🌱 Currently Learning 
 
