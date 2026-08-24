@@ -45,9 +45,3 @@ Beyond my personal projects, I’m passionate about helping others develop their
   <img src="https://img.shields.io/badge/Excel-Advanced-217346?style=flat&logo=microsoft-excel&logoColor=white" alt="Excel Skill Badge">
   <img
 </p>
-
-#### Programming & Automation
-<p>
-  <img src="https://img.shields.io/badge/Python-Beginner-3776AB?style=flat&logo=python&logoColor=white" alt="Python Skill Badge">
-  <img
-</p>
