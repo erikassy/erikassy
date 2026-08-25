@@ -12,7 +12,7 @@
   <a href="mailto:erikaenemenaye@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail"></a>
 </p>
 
-## 🚀 About Me 
+## About Me 
 I’m a Data Analyst and a graduate of Production Engineering, with expertise in transforming complex datasets into actionable insights. My work focuses on creating interactive visualizations and data-driven stories that help organizations make informed, data-backed decisions.
 
 With experience in Power BI, SQL, Excel, and data modeling, I specialize in developing comprehensive reports and dashboards that uncover patterns, trends, and opportunities within data. This portfolio showcases projects across different areas, demonstrating my ability to turn raw data into meaningful business insights.
@@ -20,8 +20,44 @@ With experience in Power BI, SQL, Excel, and data modeling, I specialize in deve
 Beyond my personal projects, I’m passionate about helping others develop their data skills. I have also tutored students on Power BI visualization for free, guiding them through the process of transforming data into clear, interactive, and insightful dashboards.
 
 
-<!-- 🌐 Replace "your-username" with your actual GitHub username -->
-### [🏆 Check Out My Full Portfolio Website](https://erikassy.github.io/)
+<!-- Replace "your-username" with your actual GitHub username -->
+### [Check Out My Full Portfolio Website](https://erikassy.github.io/)
+
+## Featured Projects
+
+### TradeZone Sales Analysis
+SQL-based analysis of retail transaction data, focusing on sales performance, products, customers, and business insights.
+
+**Tools:** PostgreSQL, SQL
+
+[View Project →](https://github.com/erikassy/Tradezone-SQL-Data-Analysis)
+
+### RFM Analysis & Customer Segmentation
+Analyzed customer purchasing behavior and segmented customers using RFM methodology to identify retention opportunities.
+
+**Tools:** Power BI, DAX, Power Query
+
+[View Project →](https://github.com/erikassy/RFM--Customer--Segmentation-)
+
+### Northwind Traders Sales Dashboard
+Interactive dashboard analyzing sales, revenue, products, customers, and regional performance.
+
+**Tools:** Power BI, DAX, Power Query
+
+[View Project →](YOUR_LINK)
+
+## What I Do
+
+- Data Cleaning & Transformation
+- Exploratory Data Analysis
+- SQL Analysis
+- Business Intelligence
+- Dashboard Development
+- Business Insights
+
+## 📫 Connect With Me
+
+[LinkedIn](linkedin.com/in/erika-enemenaye) • [GitHub](https://github.com/erikassy)
       
 ## 🔭 What I'm Currently Working On 
 
