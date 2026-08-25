@@ -42,7 +42,7 @@ Analyzed customer purchasing behavior and segmented customers using RFM methodol
 ### Northwind Traders Sales Dashboard
 Interactive dashboard analyzing sales, revenue, products, customers, and regional performance.
 
-**Tools:** Power BI, DAX, Power Query
+**Tools:** Excel, Power BI, DAX, Power Query
 
 [View Project →](YOUR_LINK)
 
