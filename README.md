@@ -23,6 +23,7 @@ Beyond my personal projects, I’m passionate about helping others develop their
 <!-- Replace "your-username" with your actual GitHub username -->
 ### [Check Out My Full Portfolio Website](https://erikassy.github.io/)
 
+
 ## Featured Projects
 
 ### TradeZone Sales Analysis
@@ -39,12 +40,6 @@ Analyzed customer purchasing behavior and segmented customers using RFM methodol
 
 [View Project →](https://github.com/erikassy/RFM---Customer---Segmentation-)
 
-### Northwind Traders Sales Dashboard
-Interactive dashboard analyzing sales, revenue, products, customers, and regional performance.
-
-**Tools:** Excel, Power BI, DAX, Power Query
-
-[View Project →](YOUR_LINK)
 
 ## What I Do
 
@@ -55,13 +50,11 @@ Interactive dashboard analyzing sales, revenue, products, customers, and regiona
 - Dashboard Development
 - Business Insights
 
-## 📫 Connect With Me
-
-[LinkedIn](linkedin.com/in/erika-enemenaye) • [GitHub](https://github.com/erikassy)
       
 ## 🔭 What I'm Currently Working On 
 
 - **Employee Attrition & HR Analytics:** Using Power BI, I want to understand why employees leave and what factors may be linked to employee turnover.
+- **NorthWind Traders:** Using Excel, Power BI to reveal sales, product performance and employees efficiency.
 - **FREE Power BI Workshop:** currently showing beginners how to use it to visualize their data for free
 
 ## 🌱 Currently Learning 
