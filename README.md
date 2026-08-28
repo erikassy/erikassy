@@ -21,7 +21,7 @@ Beyond my personal projects, I’m passionate about helping others develop their
 
 
 <!-- Replace "your-username" with your actual GitHub username -->
-## [Check Out My Full Portfolio Website](https://erikassy.github.io/)
+#### [Check Out My Full Portfolio Website](https://erikassy.github.io/)
 
 
 ## Featured Projects
