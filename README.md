@@ -40,6 +40,9 @@ Analyzed customer purchasing behavior and segmented customers using RFM methodol
 
 [View Project →](https://github.com/erikassy/RFM---Customer---Segmentation-)
 
+### NorthWind Traders
+
+
 
 ## What I Do
 
@@ -50,19 +53,11 @@ Analyzed customer purchasing behavior and segmented customers using RFM methodol
 - Dashboard Development
 - Business Insights
 
-      
-## 🔭 What I'm Currently Working On 
+## Currently Learning
 
-- **Employee Attrition & HR Analytics:** Using Power BI, I want to understand why employees leave and what factors may be linked to employee turnover.
-- **NorthWind Traders:** Using Excel, Power BI to reveal sales, product performance and employees efficiency.
-- **FREE Power BI Workshop:** currently showing beginners how to use it to visualize their data for free
-
-## 🌱 Currently Learning 
-
-- AI Automation with SimpliLearn
 - Python (Pandas)
 
-## 🛠️ Technical Skillset
+## Technical Skillset
 
 <!-- This section uses Shields.io badges. You can customize them or create your own!-->
 
